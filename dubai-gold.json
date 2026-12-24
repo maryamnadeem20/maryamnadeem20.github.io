@@ -1,12 +1,12 @@
 {
-  "rate24k": 440.25,
-  "rate22k": 407.75,
-  "rate21k": 390.75,
-  "rate18k": 335,
-  "ounce": 13693,
+  "rate24k": 438.5,
+  "rate22k": 406,
+  "rate21k": 389.25,
+  "rate18k": 333.75,
+  "ounce": 13639,
   "source": "Khaleej Times · UAE Gold Rate",
   "sourceUrl": "https://www.khaleejtimes.com/gold-forex",
   "live": true,
-  "fetchedAt": "2026-12-24T14:34:03.680Z",
+  "fetchedAt": "2026-12-24T20:24:06.540Z",
   "refreshedBy": "github-actions"
 }
